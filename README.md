@@ -23,7 +23,7 @@ This is my solution to the [Recipe Page Challenge](https://www.frontendmentor.io
 
 ### Links
 
-- Solution URL: Add your Frontend Mentor solution URL here.
+- Solution URL: (https://github.com/aaldawy923-oss/recipe-page-main)
 - Live Site URL: Add your live website URL here.
 
 ## My Process
